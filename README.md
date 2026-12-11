@@ -8,6 +8,9 @@
 
 GroupDocs.Parser for .NET is a powerful .NET parsing library that enables developers to extract text, images, metadata, barcodes, forms, and structured content-including tables of contents and hyperlinks-from 65+ document formats, including PDF, Microsoft Office (DOCX, XLSX, PPTX), email (EML, MSG), archives (ZIP, RAR), e-books (EPUB, FB2), and more.
 
+> **Use it from AI agents.** [GroupDocs.Parser MCP Server](https://products.groupdocs.com/parser/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Parser.Mcp --yes`.
+
 ### Features
 
 - Parse documents by user-defined templates.
